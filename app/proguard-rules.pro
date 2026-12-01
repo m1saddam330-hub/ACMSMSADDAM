@@ -1,0 +1,6 @@
+-keep class * extends androidx.room.RoomDatabase
+-keep @androidx.room.Entity class *
+-keep class io.github.jan.supabase.** { *; }
+-keep class kotlinx.serialization.** { *; }
+-keep class net.sqlcipher.** { *; }
+-keep class com.google.mlkit.** { *; }
